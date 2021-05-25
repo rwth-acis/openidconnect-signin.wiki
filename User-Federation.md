@@ -16,7 +16,7 @@ To setup a connection to a LDAP server, `'ldap'` has to be chosen as provider. A
 * `Vendor`: The LDAP provider. This is only a help for the upcoming settings, since it sets default values for them and creates correct mappers based on the setup of the user databases of these vendors. In our case, we have to choose **'Other'**.
 * `Username LDAP attribute`: The LDAP attribute that should be used as username in Keycloak. In our case **'uid'** (default).
 * `RDN LDAP attribute`: The RDN/top level attribute of the users within LDAP. In our case **'uid'** (default).
-* `UUID LDAP attribute`: The LDAP attribute that is used as unique identifier within LDAP. In our case **'uid'**. This has the reason that it made the migration to Keycloak easier. It will be mentioned in the section about the database of Keycloak. However, it can be set to any unique LDAP attribute.
+* `UUID LDAP attribute`: The LDAP attribute that is used as unique identifier within LDAP. In our case **'uid'**. This has the reason that it made the migration to Keycloak easier. It will be mentioned in the section about the [database of Keycloak](https://github.com/rwth-acis/openidconnect-signin/wiki/The-Keycloak-Database). However, it can be set to any unique LDAP attribute.
 * `User Object Classes`: objectClass attributes of users in LDAP. In our case **'inetOrgPerson, organizationalPerson'** (default).
 * `Connection URL`: The URL or IP adress of the LDAP server. It starts with **'ldap://'** followed by the URI or IP address.
 * `Users DN`: The distinguished name (DN) of the parent of the user entries. If the user have 'uid=alice,ou=user,dc=awesome' the field should contain 'ou=user,dc=awesome'.
