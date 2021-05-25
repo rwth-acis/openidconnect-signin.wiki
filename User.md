@@ -7,7 +7,7 @@ Within the admin console, the user section enables to view, manage and create ne
 To create a user, it is only necessary to select a username, which is unique. Note that this username can not be changed anymore, if `Edit Username` is not checked in the realm settings. After clicking on `save`, the user will be created and more options will show up.
 
 Section **Details**:
-- `ID`: This is the ID of the user, which will also be shown as **sub** in the userinfo and ID token. The ID will be randomly created by Keycloak and it is not possible to change it. To create a user with a specific ID, it has to be created in the database directly. To do so, have a look at section [Database](path-to-database).
+- `ID`: This is the ID of the user, which will also be shown as **sub** in the userinfo and ID token. The ID will be randomly created by Keycloak and it is not possible to change it. To create a user with a specific ID, it has to be created in the database directly. To do so, have a look at section [Database](https://github.com/rwth-acis/openidconnect-signin/wiki/The-Keycloak-Database).
 
 - `Username` (required): The username of the user, which was selected before. It can not be changed from the admin console if it is not enabled in the realm settings.
 - `Email`: The email address of the user. Note that Keycloak checks if the address has the form `something@something`. It does not perform further checks.
