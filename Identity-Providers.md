@@ -1,0 +1,11 @@
+# Identity Providers
+Identity providers are external services that authenticate the user to a client instead of Keycloak. These external identity provider can be other OpenID Connect or SAML 2.0 provider or social networks such as Google, GitHub or Facebook. Keycloak has build-in support for the following provider:
+
+|**User-defined** | **Social networks**|
+|-----------------|--------------------|
+|SAML 2.0, OpenID Connect v1.0, OpenID Connect via Keycloak (second instance or different realm)| GitHub, Facebook, Google, LinkedIn, Instagram, Microsoft, Bitbucket, Twitter, Openshift v3/v4, GitLab, Paypal, StackOverflow|
+
+If a user logs in through an external identity provider they are asked for some account information. Based on this Keycloak creates a new user in its own database. If the user gives a mail address or an username that is already in use in Keycloak, the user will be asked if he wants to link its Keycloak account with the identity provider, so that he can use both ways to login. The linking requires a successful login with its current Keycloak credentials.
+
+Since we do not use external identity provider at the moment and the setup depends on the provider, further explanation would be out of scope at the moment. In case the information are needed, have a look at [the official Docs of Keycloak to this topic](https://www.keycloak.org/docs/latest/server_admin/index.html#_identity_broker) or the Setup instructions of the respective providers.
+Additionally, Keycloak provides a functionality for providing access tokens of the identity provider. This is usefull, if a service wants to use the API of the identity provider in the name of the authenticated user. So if a user logs in with its GitHub account at a service, the service can request an access token to perform actions at GitHub via its REST API in the name of the user. Since we have not worked with it currently, this should only be an information what is possible and no instruction how to use it. Maybe this will change in future. More information about this can be found [in the official Docs](https://www.keycloak.org/docs/latest/server_admin/index.html#retrieving-external-idp-tokens).
